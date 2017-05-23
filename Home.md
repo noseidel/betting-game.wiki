@@ -2,4 +2,4 @@
 
 This wiki will contain some information.. but not right now :)
 
-see [Installation]
+see (Installation)
