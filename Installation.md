@@ -1,1 +1,4 @@
-TODO
+# Requirements
+## Mariadb / MySQL
+
+# Installation
